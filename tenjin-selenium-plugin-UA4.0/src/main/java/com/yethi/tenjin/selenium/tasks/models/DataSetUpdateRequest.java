@@ -1,0 +1,14 @@
+package com.yethi.tenjin.selenium.tasks.models;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class DataSetUpdateRequest {
+	private String testStepRunActionId;
+	private String startTime;
+	private String endTime;
+}

@@ -1,0 +1,36 @@
+pipeline {
+    environment {
+    	TAG = "${BUILD_NUMBER}"
+        SERVICE = "tenjin-appium-plugin"
+        VERSION = "1.0.26-UA-SNAPSHOT"
+    }
+
+    agent {label "ylib-dev-jdk17"}
+
+    stages {
+    	stage ("Build Package") {
+    		steps {
+    			script {
+    				sh 'mvn versions:set -DnewVersion=$VERSION'
+    				sh 'mvn clean package -DskipTests=true'
+    			}
+    		}
+    	}
+    	stage('build && SonarQube analysis') {
+            steps {
+                withSonarQubeEnv('sonarqube') {
+                    // Optionally use a Maven environment you've configured already
+                    sh "mvn sonar:sonar"
+                    }
+                }
+        }
+        stage ("Publish to registry") {
+            steps {
+                script {
+                    sh 'mvn deploy -DskipTests=true'
+                }
+            }
+        }
+    }
+}
+

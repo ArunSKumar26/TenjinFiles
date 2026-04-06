@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+
+	<property name="HOME_LOG" value="logs/tjnagent.log" />
+
+	<appender name="STDOUT"
+		class="ch.qos.logback.core.ConsoleAppender">
+		<encoder>
+			<pattern>%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n
+			</pattern>
+		</encoder>
+	</appender>
+
+	<appender name="FILE-ROLLING"
+		class="ch.qos.logback.core.rolling.RollingFileAppender">
+		<file>${HOME_LOG}</file>
+
+		<rollingPolicy
+			class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+			<fileNamePattern>logs/archived/app.%d{yyyy-MM-dd}.%i.log
+			</fileNamePattern>
+			<!-- each archived file, size max 10MB -->
+			<maxFileSize>10MB</maxFileSize>
+			<!-- total size of all archive files, if total size > 20GB, it will delete 
+				old archived file -->
+			<totalSizeCap>20GB</totalSizeCap>
+			<!-- 60 days to keep -->
+			<maxHistory>60</maxHistory>
+		</rollingPolicy>
+
+		<encoder>
+			<pattern>%d %p %c{1} [%t] %m%n</pattern>
+		</encoder>
+	</appender>
+	<logger name="org.slf4j" level="All" includeLocation="true" />
+	<logger name="ch.qos.logback" level="All" includeLocation="true" />
+
+	<logger name="org.springframework" level="ERROR"
+		additivity="false" includeLocation="true">
+		<appender-ref ref="STDOUT" />
+	</logger>
+	<logger name="com.yethi.tenjin.TenjinAgentApplication"
+		level="info" additivity="false" includeLocation="true">
+		<appender-ref ref="STDOUT" />
+	</logger>
+	<logger name="com" level="info" additivity="false"
+		includeLocation="true">
+		<appender-ref ref="STDOUT" />
+		<appender-ref ref="FILE-ROLLING" />
+	</logger>
+	<logger name="org" level="info" additivity="false"
+		includeLocation="true">
+		<appender-ref ref="STDOUT" />
+		<appender-ref ref="FILE-ROLLING" />
+	</logger>
+	<root level="error">
+		<appender-ref ref="STDOUT" />
+		<appender-ref ref="FILE-ROLLING" />
+	</root>
+</configuration>

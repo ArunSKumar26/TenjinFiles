@@ -1,0 +1,193 @@
+2026-04-06 11:46:59,456 [Worker-6: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2026-04-06 11:47:23,184 [Worker-10: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.yethi.tenjin:tenjin-agent:1.0.16-UA-SNAPSHOT @ D:\UjjivanWS\UjjivanWS4.13.2\tenjin-agent-UA4.0\pom.xml.
+2026-04-06 11:47:29,622 [Worker-10: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /tenjin-agent-UA4.0/src/main/java
+2026-04-06 11:47:29,622 [Worker-10: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /tenjin-agent-UA4.0/src/main/resources
+2026-04-06 11:47:29,623 [Worker-10: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /tenjin-agent-UA4.0/src/main/resources
+2026-04-06 11:47:29,623 [Worker-10: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /tenjin-agent-UA4.0/src/test/java
+2026-04-06 11:47:30,153 [Worker-10: Importing Maven projects] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Imported and configured 1 project(s) in 11 sec
+2026-04-06 11:47:31,023 [Worker-0: Download sources and javadoc] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://gitlab.com/api/v4/projects/37041024/packages/maven/com/yethi/tenjin/tenjin-selenium-finacle-adapter/0.0.1-SNAPSHOT/tenjin-selenium-finacle-adapter-0.0.1-SNAPSHOT-sources.jar
+2026-04-06 11:47:31,031 [Worker-0: Download sources and javadoc] ERROR o.e.m.j.internal.DownloadSourcesJob - Could not download sources for com.yethi.tenjin:tenjin-selenium-finacle-adapter:0.0.1-SNAPSHOT
+org.eclipse.core.runtime.CoreException: Could not resolve artifact com.yethi.tenjin:tenjin-selenium-finacle-adapter:jar:sources:0.0.1-SNAPSHOT
+	at org.eclipse.m2e.core.internal.embedder.MavenImpl.lambda$6(MavenImpl.java:584)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:394)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:228)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:214)
+	at org.eclipse.m2e.core.internal.embedder.MavenImpl.resolve(MavenImpl.java:553)
+	at org.eclipse.m2e.core.internal.embedder.MavenImpl.resolve(MavenImpl.java:538)
+	at org.eclipse.m2e.jdt.internal.DownloadSourcesJob.download(DownloadSourcesJob.java:308)
+	at org.eclipse.m2e.jdt.internal.DownloadSourcesJob.downloadAttachments(DownloadSourcesJob.java:282)
+	at org.eclipse.m2e.jdt.internal.DownloadSourcesJob.downloadMaven(DownloadSourcesJob.java:252)
+	at org.eclipse.m2e.jdt.internal.DownloadSourcesJob.downloadFilesAndPopulateToUpdate(DownloadSourcesJob.java:220)
+	at org.eclipse.m2e.jdt.internal.DownloadSourcesJob.lambda$0(DownloadSourcesJob.java:149)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:394)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:275)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:214)
+	at org.eclipse.m2e.core.embedder.IMaven.execute(IMaven.java:294)
+	at org.eclipse.m2e.jdt.internal.DownloadSourcesJob.run(DownloadSourcesJob.java:149)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+2026-04-06 11:47:31,802 [Worker-5: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-04-06 11:47:31,824 [Worker-5: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2026-04-06 11:47:31,839 [Worker-5: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-agent-UA4.0\src\test\resources
+2026-04-06 11:47:58,048 [Worker-12: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.yethi.tenjin:tenjin-appium-plugin:1.0.26-UA-SNAPSHOT @ D:\UjjivanWS\UjjivanWS4.13.2\tenjin-appium-plugin-UA4.0\pom.xml.
+2026-04-06 11:48:00,078 [Worker-12: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.yethi.tenjin:tenjin-agent:1.0.16-UA-SNAPSHOT @ D:\UjjivanWS\UjjivanWS4.13.2\tenjin-agent-UA4.0\pom.xml.
+2026-04-06 11:48:00,233 [Worker-12: Importing Maven projects] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/tenjin-appium-plugin-UA4.0: com.yethi.tenjin:tenjin-appium-plugin:1.0.26-UA-SNAPSHOT with classifier  to /tenjin-appium-plugin-UA4.0/target/classes
+2026-04-06 11:48:01,786 [Worker-12: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /tenjin-appium-plugin-UA4.0/src/main/java
+2026-04-06 11:48:01,787 [Worker-12: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /tenjin-appium-plugin-UA4.0/src/test/java
+2026-04-06 11:48:01,787 [Worker-12: Importing Maven projects] ERROR o.e.m.j.i.AbstractJavaProjectConfigurator - Failed to find a compatible VM for environment id 'JavaSE-19', falling back to workspace default
+2026-04-06 11:48:02,127 [Worker-12: Importing Maven projects] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Imported and configured 1 project(s) in 7 sec
+2026-04-06 11:48:03,286 [Worker-11: Download sources and javadoc] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://gitlab.com/api/v4/projects/37041024/packages/maven/com/yethi/tenjin/tenjin-selenium-finacle-adapter/0.0.1-SNAPSHOT/tenjin-selenium-finacle-adapter-0.0.1-SNAPSHOT-javadoc.jar
+2026-04-06 11:48:03,288 [Worker-11: Download sources and javadoc] ERROR o.e.m.j.internal.DownloadSourcesJob - Could not download javadoc for com.yethi.tenjin:tenjin-selenium-finacle-adapter:0.0.1-SNAPSHOT
+org.eclipse.core.runtime.CoreException: Could not resolve artifact com.yethi.tenjin:tenjin-selenium-finacle-adapter:jar:javadoc:0.0.1-SNAPSHOT
+	at org.eclipse.m2e.core.internal.embedder.MavenImpl.lambda$6(MavenImpl.java:584)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:394)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:228)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:214)
+	at org.eclipse.m2e.core.internal.embedder.MavenImpl.resolve(MavenImpl.java:553)
+	at org.eclipse.m2e.core.internal.embedder.MavenImpl.resolve(MavenImpl.java:538)
+	at org.eclipse.m2e.jdt.internal.DownloadSourcesJob.download(DownloadSourcesJob.java:308)
+	at org.eclipse.m2e.jdt.internal.DownloadSourcesJob.downloadAttachments(DownloadSourcesJob.java:294)
+	at org.eclipse.m2e.jdt.internal.DownloadSourcesJob.downloadMaven(DownloadSourcesJob.java:252)
+	at org.eclipse.m2e.jdt.internal.DownloadSourcesJob.downloadFilesAndPopulateToUpdate(DownloadSourcesJob.java:220)
+	at org.eclipse.m2e.jdt.internal.DownloadSourcesJob.lambda$0(DownloadSourcesJob.java:149)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:394)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:275)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:214)
+	at org.eclipse.m2e.core.embedder.IMaven.execute(IMaven.java:294)
+	at org.eclipse.m2e.jdt.internal.DownloadSourcesJob.run(DownloadSourcesJob.java:149)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+2026-04-06 11:48:04,396 [Worker-1: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2026-04-06 11:48:04,396 [Worker-1: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-appium-plugin-UA4.0\lib
+2026-04-06 11:48:04,399 [Worker-1: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2026-04-06 11:48:04,399 [Worker-1: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-appium-plugin-UA4.0\src\test\resources
+2026-04-06 11:48:04,404 [Worker-1: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2026-04-06 11:48:04,404 [Worker-1: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-appium-plugin-UA4.0\target\classes\lib
+2026-04-06 11:48:22,456 [Worker-3: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.yethi.tenjin:tenjin-selenium-finacle-adapter:0.0.1-SNAPSHOT @ D:\UjjivanWS\UjjivanWS4.13.2\tenjin-selenium-finacle-adapter\pom.xml.
+2026-04-06 11:48:22,754 [Worker-3: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.yethi.tenjin:tenjin-agent:1.0.16-UA-SNAPSHOT @ D:\UjjivanWS\UjjivanWS4.13.2\tenjin-agent-UA4.0\pom.xml.
+2026-04-06 11:48:22,908 [Worker-3: Importing Maven projects] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/tenjin-appium-plugin-UA4.0: com.yethi.tenjin:tenjin-appium-plugin:1.0.26-UA-SNAPSHOT with classifier  to /tenjin-appium-plugin-UA4.0/target/classes
+2026-04-06 11:48:22,911 [Worker-3: Importing Maven projects] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/tenjin-selenium-finacle-adapter: com.yethi.tenjin:tenjin-selenium-finacle-adapter:0.0.1-SNAPSHOT with classifier  to /tenjin-selenium-finacle-adapter/target/classes
+2026-04-06 11:48:23,439 [Worker-3: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /tenjin-selenium-finacle-adapter/src/main/java
+2026-04-06 11:48:23,440 [Worker-3: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /tenjin-selenium-finacle-adapter/src/test/java
+2026-04-06 11:48:23,440 [Worker-3: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /tenjin-selenium-finacle-adapter/src/test/resources
+2026-04-06 11:48:23,440 [Worker-3: Importing Maven projects] ERROR o.e.m.j.i.AbstractJavaProjectConfigurator - Failed to find a compatible VM for environment id 'JavaSE-19', falling back to workspace default
+2026-04-06 11:48:23,696 [Worker-3: Importing Maven projects] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Imported and configured 1 project(s) in 1 sec
+2026-04-06 11:48:24,303 [Worker-1: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-04-06 11:48:24,304 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-selenium-finacle-adapter\lib
+2026-04-06 11:48:24,307 [Worker-1: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-04-06 11:48:24,309 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2026-04-06 11:48:24,312 [Worker-1: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-04-06 11:48:24,313 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-selenium-finacle-adapter\target\classes\lib
+2026-04-06 11:48:41,151 [Worker-10: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.yethi.tenjin:tenjin-selenium-plugin:1.0.26-UA-SNAPSHOT @ D:\UjjivanWS\UjjivanWS4.13.2\tenjin-selenium-plugin-UA4.0\pom.xml.
+2026-04-06 11:48:41,475 [Worker-10: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.yethi.tenjin:tenjin-selenium-finacle-adapter:0.0.1-SNAPSHOT @ D:\UjjivanWS\UjjivanWS4.13.2\tenjin-selenium-finacle-adapter\pom.xml.
+2026-04-06 11:48:41,481 [Worker-10: Importing Maven projects] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/tenjin-selenium-plugin-UA4.0: com.yethi.tenjin:tenjin-selenium-plugin:1.0.26-UA-SNAPSHOT with classifier  to /tenjin-selenium-plugin-UA4.0/target/classes
+2026-04-06 11:48:41,644 [Worker-10: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.yethi.tenjin:tenjin-agent:1.0.16-UA-SNAPSHOT @ D:\UjjivanWS\UjjivanWS4.13.2\tenjin-agent-UA4.0\pom.xml.
+2026-04-06 11:48:41,780 [Worker-10: Importing Maven projects] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/tenjin-appium-plugin-UA4.0: com.yethi.tenjin:tenjin-appium-plugin:1.0.26-UA-SNAPSHOT with classifier  to /tenjin-appium-plugin-UA4.0/target/classes
+2026-04-06 11:48:41,783 [Worker-10: Importing Maven projects] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/tenjin-selenium-plugin-UA4.0: com.yethi.tenjin:tenjin-selenium-plugin:1.0.26-UA-SNAPSHOT with classifier  to /tenjin-selenium-plugin-UA4.0/target/classes
+2026-04-06 11:48:41,783 [Worker-10: Importing Maven projects] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/tenjin-selenium-finacle-adapter: com.yethi.tenjin:tenjin-selenium-finacle-adapter:0.0.1-SNAPSHOT with classifier  to /tenjin-selenium-finacle-adapter/target/classes
+2026-04-06 11:48:42,498 [Worker-10: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /tenjin-selenium-plugin-UA4.0/src/main/java
+2026-04-06 11:48:42,499 [Worker-10: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /tenjin-selenium-plugin-UA4.0/src/test/java
+2026-04-06 11:48:42,499 [Worker-10: Importing Maven projects] ERROR o.e.m.j.i.AbstractJavaProjectConfigurator - Failed to find a compatible VM for environment id 'JavaSE-19', falling back to workspace default
+2026-04-06 11:48:42,764 [Worker-10: Importing Maven projects] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Imported and configured 1 project(s) in 1 sec
+2026-04-06 11:48:44,922 [Worker-7: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2026-04-06 11:48:44,923 [Worker-7: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-selenium-plugin-UA4.0\lib
+2026-04-06 11:48:44,926 [Worker-7: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2026-04-06 11:48:44,927 [Worker-7: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-selenium-plugin-UA4.0\src\test\resources
+2026-04-06 11:48:44,931 [Worker-7: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2026-04-06 11:48:44,931 [Worker-7: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-selenium-plugin-UA4.0\target\classes\lib
+2026-04-06 11:49:58,252 [Worker-8: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2026-04-06 11:49:58,252 [Worker-8: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-appium-plugin-UA4.0\lib
+2026-04-06 11:49:58,254 [Worker-8: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2026-04-06 11:49:58,254 [Worker-8: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-appium-plugin-UA4.0\src\test\resources
+2026-04-06 11:49:58,256 [Worker-8: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2026-04-06 11:49:58,256 [Worker-8: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-appium-plugin-UA4.0\target\classes\lib
+2026-04-06 11:49:59,406 [Worker-8: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2026-04-06 11:49:59,407 [Worker-8: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-selenium-plugin-UA4.0\lib
+2026-04-06 11:49:59,408 [Worker-8: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2026-04-06 11:49:59,409 [Worker-8: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-selenium-plugin-UA4.0\src\test\resources
+2026-04-06 11:49:59,410 [Worker-8: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2026-04-06 11:49:59,410 [Worker-8: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-selenium-plugin-UA4.0\target\classes\lib
+2026-04-06 11:49:59,605 [Worker-8: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-04-06 11:49:59,606 [Worker-8: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-selenium-finacle-adapter\lib
+2026-04-06 11:49:59,608 [Worker-8: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-04-06 11:49:59,608 [Worker-8: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2026-04-06 11:49:59,610 [Worker-8: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-04-06 11:49:59,611 [Worker-8: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-selenium-finacle-adapter\target\classes\lib
+2026-04-06 11:50:00,016 [Worker-8: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-04-06 11:50:00,018 [Worker-8: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2026-04-06 11:50:00,022 [Worker-8: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-agent-UA4.0\src\test\resources
+2026-04-06 11:50:24,062 [Worker-6: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2026-04-06 11:50:24,360 [Worker-6: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.yethi.tenjin:tenjin-agent:1.0.16-UA-SNAPSHOT @ D:\UjjivanWS\UjjivanWS4.13.2\tenjin-agent-UA4.0\pom.xml.
+2026-04-06 11:50:25,622 [Worker-6: Updating Maven Project] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://gitlab.com/api/v4/projects/37041024/packages/maven/com/yethi/tenjin/tenjin-sdk/1.0.15-UA-SNAPSHOT/maven-metadata.xml
+2026-04-06 11:50:26,678 [Worker-6: Updating Maven Project] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://gitlab.com/api/v4/projects/37041024/packages/maven/com/yethi/tenjin/tenjin-sdk/1.0.15-UA-SNAPSHOT/maven-metadata.xml
+2026-04-06 11:50:26,812 [Worker-6: Updating Maven Project] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/tenjin-appium-plugin-UA4.0: com.yethi.tenjin:tenjin-appium-plugin:1.0.26-UA-SNAPSHOT with classifier  to /tenjin-appium-plugin-UA4.0/target/classes
+2026-04-06 11:50:26,815 [Worker-6: Updating Maven Project] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/tenjin-selenium-plugin-UA4.0: com.yethi.tenjin:tenjin-selenium-plugin:1.0.26-UA-SNAPSHOT with classifier  to /tenjin-selenium-plugin-UA4.0/target/classes
+2026-04-06 11:50:26,815 [Worker-6: Updating Maven Project] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/tenjin-selenium-finacle-adapter: com.yethi.tenjin:tenjin-selenium-finacle-adapter:0.0.1-SNAPSHOT with classifier  to /tenjin-selenium-finacle-adapter/target/classes
+2026-04-06 11:50:27,062 [Worker-6: Updating Maven Project] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-source-plugin/maven-metadata.xml
+2026-04-06 11:50:27,190 [Worker-6: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.yethi.tenjin:tenjin-appium-plugin:1.0.26-UA-SNAPSHOT @ D:\UjjivanWS\UjjivanWS4.13.2\tenjin-appium-plugin-UA4.0\pom.xml.
+2026-04-06 11:50:27,301 [Worker-6: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.yethi.tenjin:tenjin-selenium-finacle-adapter:0.0.1-SNAPSHOT @ D:\UjjivanWS\UjjivanWS4.13.2\tenjin-selenium-finacle-adapter\pom.xml.
+2026-04-06 11:50:27,305 [Worker-6: Updating Maven Project] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/tenjin-selenium-plugin-UA4.0: com.yethi.tenjin:tenjin-selenium-plugin:1.0.26-UA-SNAPSHOT with classifier  to /tenjin-selenium-plugin-UA4.0/target/classes
+2026-04-06 11:50:27,354 [Worker-6: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.yethi.tenjin:tenjin-selenium-plugin:1.0.26-UA-SNAPSHOT @ D:\UjjivanWS\UjjivanWS4.13.2\tenjin-selenium-plugin-UA4.0\pom.xml.
+2026-04-06 11:50:28,307 [Worker-6: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /tenjin-agent-UA4.0/src/main/java
+2026-04-06 11:50:28,307 [Worker-6: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /tenjin-agent-UA4.0/src/main/resources
+2026-04-06 11:50:28,307 [Worker-6: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /tenjin-agent-UA4.0/src/main/resources
+2026-04-06 11:50:28,307 [Worker-6: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /tenjin-agent-UA4.0/src/test/java
+2026-04-06 11:50:28,694 [Worker-6: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /tenjin-appium-plugin-UA4.0/src/main/java
+2026-04-06 11:50:28,695 [Worker-6: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /tenjin-appium-plugin-UA4.0/src/test/java
+2026-04-06 11:50:28,695 [Worker-6: Updating Maven Project] ERROR o.e.m.j.i.AbstractJavaProjectConfigurator - Failed to find a compatible VM for environment id 'JavaSE-19', falling back to workspace default
+2026-04-06 11:50:29,036 [Worker-6: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /tenjin-selenium-finacle-adapter/src/main/java
+2026-04-06 11:50:29,037 [Worker-6: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /tenjin-selenium-finacle-adapter/src/test/java
+2026-04-06 11:50:29,037 [Worker-6: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /tenjin-selenium-finacle-adapter/src/test/resources
+2026-04-06 11:50:29,037 [Worker-6: Updating Maven Project] ERROR o.e.m.j.i.AbstractJavaProjectConfigurator - Failed to find a compatible VM for environment id 'JavaSE-19', falling back to workspace default
+2026-04-06 11:50:29,428 [Worker-6: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /tenjin-selenium-plugin-UA4.0/src/main/java
+2026-04-06 11:50:29,429 [Worker-6: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /tenjin-selenium-plugin-UA4.0/src/test/java
+2026-04-06 11:50:29,429 [Worker-6: Updating Maven Project] ERROR o.e.m.j.i.AbstractJavaProjectConfigurator - Failed to find a compatible VM for environment id 'JavaSE-19', falling back to workspace default
+2026-04-06 11:50:30,314 [Worker-6: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 4 poms: local refresh takes 0.00 sec, refresh facades takes 4.00 sec, update config takes 1.00 sec 
+2026-04-06 11:50:31,388 [Worker-6: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2026-04-06 11:50:31,389 [Worker-6: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-appium-plugin-UA4.0\lib
+2026-04-06 11:50:31,391 [Worker-6: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2026-04-06 11:50:31,391 [Worker-6: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-appium-plugin-UA4.0\src\test\resources
+2026-04-06 11:50:31,394 [Worker-6: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2026-04-06 11:50:31,394 [Worker-6: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-appium-plugin-UA4.0\target\classes\lib
+2026-04-06 11:50:32,712 [Worker-6: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2026-04-06 11:50:32,712 [Worker-6: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-selenium-plugin-UA4.0\lib
+2026-04-06 11:50:32,713 [Worker-6: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2026-04-06 11:50:32,713 [Worker-6: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-selenium-plugin-UA4.0\src\test\resources
+2026-04-06 11:50:32,714 [Worker-6: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2026-04-06 11:50:32,714 [Worker-6: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-selenium-plugin-UA4.0\target\classes\lib
+2026-04-06 11:50:32,980 [Worker-6: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-04-06 11:50:32,981 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-selenium-finacle-adapter\lib
+2026-04-06 11:50:32,984 [Worker-6: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-04-06 11:50:32,985 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2026-04-06 11:50:32,987 [Worker-6: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-04-06 11:50:32,988 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-selenium-finacle-adapter\target\classes\lib
+2026-04-06 11:50:33,542 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-04-06 11:50:33,554 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2026-04-06 11:50:33,558 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-agent-UA4.0\src\test\resources
+2026-04-06 11:54:34,344 [Worker-5: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2026-04-06 11:56:27,215 [Worker-5: Building] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/tenjin-selenium-plugin-UA4.0: com.yethi.tenjin:tenjin-selenium-plugin:1.0.26-UA-SNAPSHOT with classifier  to /tenjin-selenium-plugin-UA4.0/target/classes
+2026-04-06 11:56:27,691 [Worker-5: Building] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/tenjin-appium-plugin-UA4.0: com.yethi.tenjin:tenjin-appium-plugin:1.0.26-UA-SNAPSHOT with classifier  to /tenjin-appium-plugin-UA4.0/target/classes
+2026-04-06 11:56:27,694 [Worker-5: Building] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/tenjin-selenium-plugin-UA4.0: com.yethi.tenjin:tenjin-selenium-plugin:1.0.26-UA-SNAPSHOT with classifier  to /tenjin-selenium-plugin-UA4.0/target/classes
+2026-04-06 11:56:27,694 [Worker-5: Building] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/tenjin-selenium-finacle-adapter: com.yethi.tenjin:tenjin-selenium-finacle-adapter:0.0.1-SNAPSHOT with classifier  to /tenjin-selenium-finacle-adapter/target/classes
+2026-04-06 11:56:38,166 [Worker-14: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2026-04-06 11:56:38,166 [Worker-14: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-selenium-plugin-UA4.0\lib
+2026-04-06 11:56:38,169 [Worker-14: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2026-04-06 11:56:38,169 [Worker-14: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-selenium-plugin-UA4.0\src\test\resources
+2026-04-06 11:56:38,174 [Worker-14: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2026-04-06 11:56:38,174 [Worker-14: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-selenium-plugin-UA4.0\target\classes\lib
+2026-04-06 11:56:51,845 [Worker-2: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2026-04-06 11:56:52,153 [Worker-2: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.yethi.tenjin:tenjin-agent:1.0.16-UA-SNAPSHOT @ D:\UjjivanWS\UjjivanWS4.13.2\tenjin-agent-UA4.0\pom.xml.
+2026-04-06 11:56:52,928 [Worker-2: Updating Maven Project] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://gitlab.com/api/v4/projects/37041024/packages/maven/com/yethi/tenjin/tenjin-sdk/1.0.15-UA-SNAPSHOT/maven-metadata.xml
+2026-04-06 11:56:53,939 [Worker-2: Updating Maven Project] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://gitlab.com/api/v4/projects/37041024/packages/maven/com/yethi/tenjin/tenjin-sdk/1.0.15-UA-SNAPSHOT/maven-metadata.xml
+2026-04-06 11:56:54,077 [Worker-2: Updating Maven Project] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/tenjin-appium-plugin-UA4.0: com.yethi.tenjin:tenjin-appium-plugin:1.0.26-UA-SNAPSHOT with classifier  to /tenjin-appium-plugin-UA4.0/target/classes
+2026-04-06 11:56:54,080 [Worker-2: Updating Maven Project] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/tenjin-selenium-plugin-UA4.0: com.yethi.tenjin:tenjin-selenium-plugin:1.0.26-UA-SNAPSHOT with classifier  to /tenjin-selenium-plugin-UA4.0/target/classes
+2026-04-06 11:56:54,080 [Worker-2: Updating Maven Project] INFO  o.e.m.c.i.p.WorkspaceClassifierResolverManager - Resolving P/tenjin-selenium-finacle-adapter: com.yethi.tenjin:tenjin-selenium-finacle-adapter:0.0.1-SNAPSHOT with classifier  to /tenjin-selenium-finacle-adapter/target/classes
+2026-04-06 11:56:54,483 [Worker-2: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /tenjin-agent-UA4.0/src/main/java
+2026-04-06 11:56:54,483 [Worker-2: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /tenjin-agent-UA4.0/src/main/resources
+2026-04-06 11:56:54,483 [Worker-2: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /tenjin-agent-UA4.0/src/main/resources
+2026-04-06 11:56:54,484 [Worker-2: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /tenjin-agent-UA4.0/src/test/java
+2026-04-06 11:56:54,484 [Worker-2: Updating Maven Project] ERROR o.e.m.j.i.AbstractJavaProjectConfigurator - Failed to find a compatible VM for environment id 'JavaSE-17', falling back to workspace default
+2026-04-06 11:56:55,214 [Worker-2: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 1 poms: local refresh takes 0.00 sec, refresh facades takes 2.00 sec, update config takes 0.00 sec 
+2026-04-06 11:56:56,240 [Worker-4: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-04-06 11:56:56,253 [Worker-4: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2026-04-06 11:56:56,259 [Worker-4: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\UjjivanWS\UjjivanWS4.13.2\tenjin-agent-UA4.0\src\test\resources
+2026-04-06 11:57:15,881 [Worker-2: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-04-06 11:57:15,881 [Worker-2: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
